@@ -71,24 +71,56 @@
 				</thead>
 				<tbody>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:50 - 9:00</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:00 - 8:10</td>
 						<td class="w-full border border-gray-300 px-4 py-2">Opening Remarks</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">9:00 - 10:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk 1 & 2</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:10 - 8:20</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Hydra-0: Action Flow for Generalist World Modeling and Control (Oral)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:00 - 10:15</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:20 - 8:30</td>
+						<td class="w-full border border-gray-300 px-4 py-2">ThinkWorld: World Imagination Reinforces Embodied Action Reasoning (Oral)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:30 - 9:00</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Kristen Grauman)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">9:00 - 9:30</td>
 						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:15 - 11:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Oral Presentations</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">9:30 - 10:00</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Jie Tan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 - 12:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk 3 & 4</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:00 - 10:10</td>
+						<td class="w-full border border-gray-300 px-4 py-2">LIBERO-MAX: Do Robot Policies Adapt When the World Changes? (Oral)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:10 - 10:20</td>
+						<td class="w-full border border-gray-300 px-4 py-2">PointZero: 3D Point Track Completion as a Spatiotemporal Pre-Training Objective (Oral)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:20 - 10:30</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training (Oral)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:30 - 10:40</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Multisensory Continual Learning: Adapting Pretrained Visuomotor Policies to Force (Oral)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:40 - 11:00</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Best Paper Award Ceremony</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 - 11:30</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Max Jiang)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:30 - 12:00</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Hang Zhao)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">12:00 - 13:00</td>
@@ -96,27 +128,27 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">13:00 - 14:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Poster Session 1</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Poster Session</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:00 - 15:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk 5, 6, 7</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:00 - 14:30</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Paul Liang)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">15:30 - 16:15</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:30 - 15:00</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Tsung-Yi Lin)</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">15:00 - 15:15</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break and Demo Setup</td>
+					</tr>
+					<tr class="odd:bg-white even:bg-gray-50">
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">15:15 - 16:15</td>
 						<td class="w-full border border-gray-300 px-4 py-2">Demo & Networking</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:15 - 16:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break</td>
-					</tr>
-					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:30 - 17:15</td>
+						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:15 - 17:00</td>
 						<td class="w-full border border-gray-300 px-4 py-2">Panel Discussion</td>
-					</tr>
-					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">17:15 - 18:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Poster Session 2</td>
 					</tr>
 					</tbody>
 			</table>
