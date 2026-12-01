@@ -8,6 +8,137 @@
 	import Call from '../content/call.md';
 	import Intro from '../content/intro.md';
 	// import PaperList from '$lib/components/PaperList.svelte';
+	// Invited Talks data (ordered by workshop schedule).
+	// Speakers with empty title/abstract/bio are automatically hidden.
+	// Fill in their fields once confirmed, or append a new speaker object.
+	const invitedTalks = [
+		{
+		id: "kristen-grauman",
+		name: "Kristen Grauman",
+		affiliation: "UT Austin",
+		link: "https://www.cs.utexas.edu/~grauman/",
+		image: "https://www.cs.utexas.edu/~grauman/kristen.jpg",
+		time: "8:30 - 9:00",
+		title: "",
+		abstract: "",
+		bio: ""
+		},
+		{
+		id: "jie-tan",
+		name: "Jie Tan",
+		affiliation: "Google DeepMind",
+		link: "https://www.jie-tan.net/",
+		image: "https://www.jie-tan.net/img/MyPhoto.jpg",
+		time: "9:30 - 10:00",
+		title: "",
+		abstract: "",
+		bio: ""
+		},
+		{
+		id: "max-jiang",
+		name: "Max Jiang",
+		affiliation: "Waymo",
+		link: "https://maxjiang.ml/",
+		image: "https://maxjiang.ml/assets/img/max_profile_pic_sq.JPG",
+		time: "11:00 - 11:30",
+		title: "",
+		abstract: "",
+		bio: ""
+		},
+		{
+		id: "hang-zhao",
+		name: "Hang Zhao",
+		affiliation: "Tsinghua University / Galaxea AI",
+		link: "https://hangzhaomit.github.io/",
+		image: "https://hangzhaomit.github.io/images/profile3.jpg",
+		time: "11:30 - 12:00",
+		title: "Making Robot Foundation Models Fast",
+		abstract:
+			"Frontier models now top robot manipulation benchmarks without " +
+			"robot-specific training. Their physical understanding is " +
+			"arriving fast. But these benchmarks pause the world while " +
+			"the model thinks, and a real robot cannot wait. In this talk, " +
+			"I ask what a robot should compute at execution time, and what " +
+			"it should have learned beforehand. I will first show, with a " +
+			"controlled experiment, how different ways of using a frontier " +
+			"model fare once the clock keeps running: policies that ask " +
+			"the model at every step collapse, while those that ask a few " +
+			"times and let a faster layer act survive. I will then present " +
+			"three ways to make that faster layer quick without making it " +
+			"less capable: world action models that learn from video in " +
+			"training and skip video generation at execution; " +
+			"vision-language-action models that reason only when needed; " +
+			"and streaming action tokenizers that execute as they are " +
+			"generated. I will close with a request for evaluation: report " +
+			"success before a deadline, with inference time counted.",
+		bio:
+			"Hang Zhao is an Assistant Professor at IIIS, Tsinghua " +
+			"University, and a co-founder of Galaxea AI, a robotics " +
+			"startup. His research spans foundation models for robot " +
+			"manipulation, agile whole-body locomotion, and " +
+			"vision-centric autonomous driving. Before joining Tsinghua, " +
+			"he was a research scientist at Waymo. He received his Ph.D. " +
+			"from MIT, advised by Professor Antonio Torralba."
+		},
+		{
+		id: "paul-liang",
+		name: "Paul Liang",
+		affiliation: "MIT",
+		link: "https://pliang279.github.io/",
+		image: "https://pliang279.github.io/images/paul-liang-headshot-small.jpg",
+		time: "14:00 - 14:30",
+		title: "Explorations in Tactile and Olfactory Sensing",
+		abstract:
+			"In this talk, I will explore emerging directions in tactile " +
+			"and olfactory sensing, from robotic perception and " +
+			"interaction through touch to smell sensing and transmission. " +
+			"Adding these new sensory modalities to the AI toolkit " +
+			"introduces new capabilities in robotics, multimodal AI, and " +
+			"human-centered AI.",
+		bio:
+			"Paul Liang is an Assistant Professor at MIT where he directs " +
+			"the Multisensory Intelligence Group. His research develops " +
+			"the foundations of multisensory and compounding intelligence " +
+			"to advance human capabilities and well-being. He has received " +
+			"multiple best paper awards, the CMU Distinguished " +
+			"Dissertation Award, research awards from Microsoft, Nvidia, " +
+			"and Meta, and the Alan J. Perlis Teaching Award."
+		},
+		{
+		id: "tsung-yi-lin",
+		name: "Tsung-Yi Lin",
+		affiliation: "NVIDIA Research",
+		link: "https://tsungyilin.info/",
+		image: "https://tsungyilin.info/images/tsungyi.jpeg",
+		time: "14:30 - 15:00",
+		title: "Physical AI Learns across Language, Vision, and Action",
+		abstract:
+			"Physical AI requires models that connect perception and " +
+			"reasoning with the ability to act in the world. This talk " +
+			"introduces NVIDIA Cosmos and explores how world foundation " +
+			"models learn across language, vision, and action to support " +
+			"generalizable robot intelligence. It examines how " +
+			"understanding, generation, and policy learning can reinforce " +
+			"one another, and how large-scale human video can complement " +
+			"limited robot demonstrations. The talk also discusses neural " +
+			"simulation for evaluating and refining policies before " +
+			"real-world deployment. Together, these capabilities offer a " +
+			"path toward physical AI systems that can interpret their " +
+			"surroundings, anticipate the consequences of actions, and " +
+			"perform tasks across diverse environments.",
+		bio:
+			"Tsung-Yi Lin is a Research Director at NVIDIA Cosmos Lab, " +
+			"where he develops foundation models for physical AI. He led " +
+			"the creation of the COCO dataset and developed influential " +
+			"methods for object detection, including Feature Pyramid " +
+			"Networks and Focal Loss. His work on Focal Loss for Dense " +
+			"Object Detection received the Best Student Paper Award at " +
+			"ICCV 2017. Together with his COCO collaborators, he received " +
+			"the PAMI Mark Everingham Prize at ICCV 2023 and the " +
+			"Koenderink Prize at ECCV 2024, recognizing COCO's lasting " +
+			"impact on computer vision."
+		}
+	];
 </script>
 
 <svelte:head>
@@ -38,6 +169,8 @@
 				<NavLink href="#schedule">SCHEDULE</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#speakers">SPEAKERS</NavLink>
+				<div class="mx-2 text-gray-400">/</div>
+				<NavLink href="#talks">TALKS</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#organizers">ORGANIZERS</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
@@ -224,6 +357,84 @@
 					image="https://maxjiang.ml/assets/img/max_profile_pic_sq.JPG"
 				></Person>
 			</div>
+		</div>
+	</Block>
+	<Block>
+		<h1 class="mb-6 scroll-mt-20 text-2xl font-bold" id="talks">
+		Invited Talks
+		</h1>
+		<div class="space-y-6">
+		{#each invitedTalks as talk (talk.id)}
+			{#if talk.title || talk.abstract || talk.bio}
+			<article
+				id="talk-{talk.id}"
+				class="scroll-mt-20 rounded-lg border border-gray-200 bg-white p-5"
+			>
+				<div
+				class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
+				>
+				<div class="flex items-center gap-3">
+					<img
+					src={talk.image}
+					alt={talk.name}
+					class="h-12 w-12 shrink-0 rounded-full object-cover"
+					/>
+					<div>
+					<a
+						href={talk.link}
+						target="_blank"
+						rel="noreferrer"
+						class="text-base font-bold text-gray-900 hover:underline"
+					>
+						{talk.name}
+					</a>
+					<div class="text-sm text-gray-600">{talk.affiliation}</div>
+					</div>
+				</div>
+				{#if talk.time}
+					<span
+					class="self-start rounded-md border border-gray-300 bg-gray-50 px-2 py-0.5 font-mono text-xs text-gray-700 sm:self-center"
+					>
+					{talk.time}
+					</span>
+				{/if}
+				</div>
+				{#if talk.title}
+				<h2 class="mt-4 font-serif text-xl font-semibold text-gray-900">
+					{talk.title}
+				</h2>
+				{/if}
+				{#if talk.abstract}
+				<details open class="mt-3">
+					<summary
+					class="cursor-pointer select-none font-mono text-xs font-semibold tracking-wider text-gray-500 uppercase hover:text-gray-800"
+					>
+					Abstract
+					</summary>
+					<p
+					class="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-700 md:text-justify"
+					>
+					{talk.abstract}
+					</p>
+				</details>
+				{/if}
+				{#if talk.bio}
+				<details class="mt-3 border-t border-gray-100 pt-3">
+					<summary
+					class="cursor-pointer select-none font-mono text-xs font-semibold tracking-wider text-gray-500 uppercase hover:text-gray-800"
+					>
+					Speaker Bio
+					</summary>
+					<p
+					class="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-600 md:text-justify"
+					>
+					{talk.bio}
+					</p>
+				</details>
+				{/if}
+			</article>
+			{/if}
+		{/each}
 		</div>
 	</Block>
 	<Block padding="pb-4">
