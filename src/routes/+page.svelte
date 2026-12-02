@@ -187,12 +187,16 @@
 	</div> -->
 	<Block padding="py-8" class="md:text-justify">
 		<Intro />
+		<p class="mt-4 font-bold text-red-600">
+			The workshop will feature an exciting lineup of invited talks from
+			leading researchers across academia and frontier labs, as well as an
+			on-site demo by the NVIDIA Cosmos team, etc (15:15 - 16:15). We warmly invite you to join us!
+    	</p>
 	</Block>
 	<Block>
-		<h1 class="mb-6 text-2xl font-bold" id="schedule">Tentative Schedule</h1>
+		<h1 class="mb-6 text-2xl font-bold" id="schedule">Schedule</h1>
 		<div class="mb-6 text-sm">
-			<p><strong>Location:</strong> TBD</p>
-			<p><strong>Room Capacity:</strong> TBD</p>
+			<p><strong>Location:</strong> ICC Sydney Convention Centre Level 2 PARKSIDE 2</p>
 		</div>
 		<div>
 			<table class="w-full border-collapse border border-gray-300 text-sm">
@@ -469,7 +473,7 @@
 				></Person>
 				<Person
 					name="Ruoshi Liu"
-					affiliation="Amazon FAR"
+					affiliation="University of Maryland / Amazon FAR"
 					link="https://ruoshiliu.github.io/"
 					image="https://ruoshiliu.github.io/resources/ruoshi-1-small.jpg"
 				></Person>
