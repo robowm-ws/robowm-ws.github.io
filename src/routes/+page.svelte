@@ -257,7 +257,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:30 - 12:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Hang Zhao)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk: "Making Robot Foundation Models Fast" (Hang Zhao)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">12:00 - 13:00</td>
@@ -269,11 +269,11 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:00 - 14:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Paul Liang)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk: "Explorations in Tactile and Olfactory Sensing" (Paul Liang)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:30 - 15:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Tsung-Yi Lin)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk: "Physical AI Learns across Language, Vision, and Action" (Tsung-Yi Lin)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">15:00 - 15:15</td>
@@ -328,7 +328,7 @@
 				></Person>
 				<Person
 					name="Hang Zhao"
-					affiliation="Tsinghua University / Galaxia AI"
+					affiliation="Tsinghua University / Galaxea AI"
 					link="https://hangzhaomit.github.io/"
 					image="https://hangzhaomit.github.io/images/profile3.jpg"
 				></Person>
@@ -369,75 +369,82 @@
 		</h1>
 		<div class="space-y-6">
 		{#each invitedTalks as talk (talk.id)}
-			{#if talk.title || talk.abstract || talk.bio}
 			<article
-				id="talk-{talk.id}"
-				class="scroll-mt-20 rounded-lg border border-gray-200 bg-white p-5"
+			id="talk-{talk.id}"
+			class="scroll-mt-20 rounded-lg border border-gray-200 bg-white p-5"
 			>
-				<div
+			<div
 				class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between"
-				>
+			>
 				<div class="flex items-center gap-3">
-					<img
+				<img
 					src={talk.image}
 					alt={talk.name}
 					class="h-12 w-12 shrink-0 rounded-full object-cover"
-					/>
-					<div>
+				/>
+				<div>
 					<a
-						href={talk.link}
-						target="_blank"
-						rel="noreferrer"
-						class="text-base font-bold text-gray-900 hover:underline"
+					href={talk.link}
+					target="_blank"
+					rel="noreferrer"
+					class="text-base font-bold text-gray-900 hover:underline"
 					>
-						{talk.name}
+					{talk.name}
 					</a>
 					<div class="text-sm text-gray-600">{talk.affiliation}</div>
-					</div>
+				</div>
 				</div>
 				{#if talk.time}
-					<span
+				<span
 					class="self-start rounded-md border border-gray-300 bg-gray-50 px-2 py-0.5 font-mono text-xs text-gray-700 sm:self-center"
-					>
+				>
 					{talk.time}
-					</span>
+				</span>
 				{/if}
-				</div>
-				{#if talk.title}
+			</div>
+			{#if talk.title}
 				<h2 class="mt-4 font-serif text-xl font-semibold text-gray-900">
-					{talk.title}
+				{talk.title}
 				</h2>
-				{/if}
-				{#if talk.abstract}
-				<details open class="mt-3">
-					<summary
-					class="cursor-pointer select-none font-mono text-xs font-semibold tracking-wider text-gray-500 uppercase hover:text-gray-800"
-					>
-					Abstract
-					</summary>
-					<p
-					class="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-700 md:text-justify"
-					>
-					{talk.abstract}
-					</p>
-				</details>
-				{/if}
-				{#if talk.bio}
-				<details class="mt-3 border-t border-gray-100 pt-3">
-					<summary
-					class="cursor-pointer select-none font-mono text-xs font-semibold tracking-wider text-gray-500 uppercase hover:text-gray-800"
-					>
-					Speaker Bio
-					</summary>
-					<p
-					class="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-600 md:text-justify"
-					>
-					{talk.bio}
-					</p>
-				</details>
-				{/if}
-			</article>
+			{:else}
+				<h2 class="mt-4 font-serif text-xl italic text-gray-400">
+				Title: TBD
+				</h2>
 			{/if}
+			{#if talk.abstract}
+				<details open class="mt-3">
+				<summary
+					class="cursor-pointer select-none font-mono text-xs font-semibold tracking-wider text-gray-500 uppercase hover:text-gray-800"
+				>
+					Abstract
+				</summary>
+				<p
+					class="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-700 md:text-justify"
+				>
+					{talk.abstract}
+				</p>
+				</details>
+			{/if}
+			{#if talk.bio}
+				<details class="mt-3 border-t border-gray-100 pt-3">
+				<summary
+					class="cursor-pointer select-none font-mono text-xs font-semibold tracking-wider text-gray-500 uppercase hover:text-gray-800"
+				>
+					Speaker Bio
+				</summary>
+				<p
+					class="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-600 md:text-justify"
+				>
+					{talk.bio}
+				</p>
+				</details>
+			{/if}
+			{#if !talk.abstract && !talk.bio}
+				<p class="mt-2 text-sm italic text-gray-500">
+				Abstract and bio: TBD
+				</p>
+			{/if}
+			</article>
 		{/each}
 		</div>
 	</Block>
