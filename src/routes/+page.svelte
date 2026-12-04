@@ -213,7 +213,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:10 - 8:20</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Hydra-0: Action Flow for Generalist World Modeling and Control (Oral)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training (Oral)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:20 - 8:30</td>
@@ -241,7 +241,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:20 - 10:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training (Oral)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Hydra-0: Action Flow for Generalist World Modeling and Control (Oral)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:30 - 10:40</td>
