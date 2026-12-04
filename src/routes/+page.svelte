@@ -285,7 +285,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:15 - 17:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Panel Discussion</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Panel Discussion (Tsung-Yi Lin, Paul Liang, Max Jiang, Jie Tan)</td>
 					</tr>
 					</tbody>
 			</table>
