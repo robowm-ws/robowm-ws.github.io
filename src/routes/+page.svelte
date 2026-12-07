@@ -30,9 +30,9 @@
 		link: "https://www.jie-tan.net/",
 		image: "https://www.jie-tan.net/img/MyPhoto.jpg",
 		time: "9:30 - 10:00",
-		title: "",
-		abstract: "",
-		bio: ""
+		title: "What research should we do in the fast changing world of robotics?",
+		abstract: "AI robotics is moving faster than ever. For researchers and students navigating these rapid paradigm shifts, a natural question arises: what should we work on? In this talk, I will review the history of model-based robot learning, from hand-crafted models, to general-purpose physics simulators, to sample-efficient model-based RL, to video-based world models, and to frontier multimodal LLM agents. Across every transition, two trends stand out: scalability continually rises while the barrier to contribute collapses. Based on these observations, I will discuss future trends of robotics research and thoughts about how to choose research problems in the rapidly-changing AI robotics field.",
+		bio: "Jie Tan is a Director in the robotics team of Google DeepMind. His research focuses on building robot foundation models and applying deep reinforcement learning on robots, with interests spanning locomotion, navigation, manipulation, simulation, and sim-to-real transfer. His team has pioneered recent paradigm shifts in robot learning, including deep reinforcement learning for locomotion and robot foundation models (e.g. SayCan, RT-1, RT-2, RT-X, Gemini Robotics). Jie Tan is also an adjunct professor at the Computer Science department at Stanford University. He got his PhD at the Computer Graphics Laboratory in Georgia Tech."
 		},
 		{
 		id: "max-jiang",
