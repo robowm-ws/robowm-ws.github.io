@@ -19,9 +19,9 @@
 		link: "https://www.cs.utexas.edu/~grauman/",
 		image: "https://www.cs.utexas.edu/~grauman/kristen.jpg",
 		time: "8:30 - 9:00",
-		title: "",
-		abstract: "",
-		bio: ""
+		title: "World Models Beyond the Visible",
+		abstract: "Human video captures the rich interplay between actions, intentions, and changes in the physical world. In this talk, I will explore how learning from human activity video can inform the prediction of future interactions, action-conditioned dynamics, and persistent world states. I will highlight two challenges: expanding the experience from which world models can learn and retaining action consequences even as their visual evidence disappears.",
+		bio: "Kristen Grauman is a Professor in the Department of Computer Science at the University of Texas at Austin. Previously, she was a Research Director at Meta FAIR. Her research in computer vision and machine learning focuses on video understanding and embodied perception. She recently led the Ego4D and Ego-Exo4D initiatives, large-scale efforts advancing first-person and ego-exo video understanding. She received her Ph.D. from MIT and is a Fellow of AAAS, IEEE, and AAAI. Her honors include the 2026 Hill Prize in AI, the 2025 PAMI Huang Prize, a Sloan Fellowship, the IJCAI Computers and Thought Award, and multiple best paper and test-of-time awards in computer vision. She has served as Associate Editor-in-Chief for PAMI and Program Chair for CVPR, NeurIPS, and ICCV."
 		},
 		{
 		id: "jie-tan",
@@ -221,7 +221,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:30 - 9:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Kristen Grauman)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk: "World Models Beyond the Visible" (Kristen Grauman)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">9:00 - 9:30</td>
@@ -229,7 +229,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">9:30 - 10:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Jie Tan)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk: "What research should we do in the fast changing world of robotics?" (Jie Tan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:00 - 10:10</td>
