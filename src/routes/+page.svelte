@@ -253,7 +253,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 - 11:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk (Max Jiang)</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Invited Talk: Closing the Policy-Simulation-Evaluation autonomy Loop with Multimodal World Action Models (Max Jiang)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:30 - 12:00</td>
