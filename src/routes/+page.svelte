@@ -41,9 +41,9 @@
 		link: "https://maxjiang.ml/",
 		image: "https://maxjiang.ml/assets/img/max_profile_pic_sq.JPG",
 		time: "11:00 - 11:30",
-		title: "",
-		abstract: "",
-		bio: ""
+		title: "Closing the policy-simulation-evaluation autonomy loop with multimodal world action models",
+		abstract: "Looped environments have presented themselves as an extremely promising avenue for recursive self-improvement across a range of vertical tasks, from frontier model development across coding and math/science domains to the autonomy stack. The core of the autonomy loop for physical intelligence involves three components, including the action policy, simulation and evaluation. In this talk, I will share recent advancements in the next generation Waymo World Model that unifies all components of the autonomy loop in a multimodal world action model and discuss the vast opportunities enabled by this new world modeling paradigm.",
+		bio: "Max is currently a Senior Manager / Senior Staff Research Scientist at Waymo, where he leads the World Modeling research team in Waymo AI Foundations, building bleeding-edge world models for autonomy. His research interest is in building foundational generative models that serve the entire self driving stack, from end-to-end driving systems to end-to-end simulators."
 		},
 		{
 		id: "hang-zhao",
